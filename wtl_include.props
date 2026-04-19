@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- No toolset override - use project defaults -->
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Users\dO\Data\Programming\Projects\foobar2000_device_sync_playlist\WTL\Include;D:\Users\dO\Data\Programming\Projects\foobar2000_device_sync_playlist\atl_pkg\atlmfc\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+  </ItemDefinitionGroup>
+</Project>

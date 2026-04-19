@@ -1,0 +1,70 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+#include "winres.h"
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Japanese resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_JPN)
+LANGUAGE LANG_JAPANESE, SUBLANG_DEFAULT
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_PREFERENCES DIALOGEX 0, 0, 396, 320
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    // Preset section (left column)
+    LTEXT           "Presets:", IDC_STATIC_PRESET, 4, 4, 100, 8
+    LISTBOX         IDC_PRESET_LIST, 4, 16, 120, 110, LBS_NOTIFY | WS_VSCROLL | WS_BORDER | WS_TABSTOP
+    PUSHBUTTON      "Add", IDC_PRESET_ADD, 4, 130, 38, 14
+    PUSHBUTTON      "Remove", IDC_PRESET_REMOVE, 44, 130, 38, 14
+    PUSHBUTTON      "Rename", IDC_PRESET_RENAME, 84, 130, 38, 14
+
+    // Playlist selection (right of presets)
+    LTEXT           "Playlists to sync:", IDC_STATIC_PLAYLISTS, 134, 4, 258, 8
+    CONTROL         "", IDC_PLAYLIST_LIST, "SysListView32", LVS_REPORT | LVS_NOCOLUMNHEADER | WS_BORDER | WS_TABSTOP, 134, 16, 258, 110
+
+    // Settings section (bottom area)
+    LTEXT           "Output directory:", IDC_STATIC_OUTPUT, 4, 154, 60, 8
+    EDITTEXT        IDC_OUTPUT_PATH, 68, 152, 290, 14, ES_AUTOHSCROLL
+    PUSHBUTTON      "...", IDC_OUTPUT_BROWSE, 362, 152, 30, 14
+
+    LTEXT           "Output ext:", IDC_STATIC_OUTEXT, 4, 174, 60, 8
+    EDITTEXT        IDC_OUTPUT_EXT, 68, 172, 60, 14, ES_AUTOHSCROLL
+
+    LTEXT           "Encoder command:", IDC_STATIC_ENCODER, 4, 194, 64, 8
+    EDITTEXT        IDC_ENCODER_CMD, 68, 192, 324, 40, ES_AUTOHSCROLL | ES_MULTILINE | ES_WANTRETURN | WS_VSCROLL
+
+    LTEXT           "ReplayGain:", IDC_STATIC_RGMODE, 4, 242, 60, 8
+    COMBOBOX        IDC_RG_MODE, 68, 240, 200, 80, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_RENAME DIALOGEX 0, 0, 220, 50
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Rename Preset"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Name:", -1, 4, 8, 24, 8
+    EDITTEXT        IDC_RENAME_EDIT, 30, 6, 186, 14, ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "OK", IDOK, 110, 30, 50, 14
+    PUSHBUTTON      "Cancel", IDCANCEL, 166, 30, 50, 14
+END
+
+IDD_SYNC_RESULT DIALOGEX 0, 0, 450, 350
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Device Sync Playlist - Sync Result"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    EDITTEXT        IDC_RESULT_LOG, 4, 4, 442, 320, ES_MULTILINE | ES_READONLY | ES_AUTOVSCROLL | WS_VSCROLL
+    DEFPUSHBUTTON   "Close", IDC_RESULT_CLOSE, 195, 330, 60, 14
+END
+
+#endif // Japanese resources
